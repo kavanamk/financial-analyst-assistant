@@ -2,7 +2,10 @@
 
 A full-stack Flask application that combines real-time stock data, portfolio optimization, and AI-driven insights using **DSPy** and **OpenAI**.
 
-https://github.com/user-attachments/assets/3a36a6d6-e679-4de4-95df-3195df69b14a
+
+
+https://github.com/user-attachments/assets/64ed093b-9900-4e94-b63b-78973dfca71a
+
 
 
 ## 1. Technical Indicators
